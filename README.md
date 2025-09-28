@@ -1,0 +1,2 @@
+# AstronautDailyScheduleOrganizer
+The Astronaut Daily Schedule Organizer is a console-based Java application that helps astronauts efficiently manage their daily tasks. It supports adding, editing, removing, viewing, and marking tasks as completed, while ensuring no schedule conflicts occur. All data is stored in JSON for persistence, and a logging system tracks operations and errors for reliability.
